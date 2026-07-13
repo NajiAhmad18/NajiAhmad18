@@ -363,4 +363,6 @@ Software Engineering Undergraduate · SLIIT · Sri Lanka
 
 </div>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:8a2be2,50:007acc,100:0d1117)
+![Footer](https://capsule-render.vercel.app/api?type=waving&height=170&section=footer&width=1200&color=0:0d1117,35:007acc,70:8a2be2,100:0d1117)
+
+</div>
