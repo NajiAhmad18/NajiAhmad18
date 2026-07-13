@@ -353,16 +353,24 @@ Team members can create and submit structured reports, while administrators gain
 <strong>Naji Ahmad Javahir</strong>  
 Software Engineering Undergraduate · SLIIT · Sri Lanka
 
+<br/>
+
 <em>Open to software engineering opportunities, technical collaboration, and meaningful product development.</em>
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-NajiAhmad18-181717?style=flat-square&logo=github)](https://github.com/NajiAhmad18)
-[![Portfolio](https://img.shields.io/badge/Portfolio-najiahmad.vercel.app-8a2be2?style=flat-square&logo=vercel)](https://najiahmad.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Naji%20Ahmad%20Javahir-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/naji-ahmad-javahir/)
+[![GitHub](https://img.shields.io/badge/GitHub-NajiAhmad18-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NajiAhmad18)
+&nbsp;
+[![Portfolio](https://img.shields.io/badge/Portfolio-najiahmad.vercel.app-8a2be2?style=flat-square&logo=vercel&logoColor=white)](https://najiahmad.vercel.app)
+&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Naji%20Ahmad%20Javahir-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naji-ahmad-javahir/)
 
-</div>
+<br/><br/>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=170&section=footer&width=1200&color=0:0d1117,35:007acc,70:8a2be2,100:0d1117)
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=170&section=footer&color=0:0d1117,35:007acc,70:8a2be2,100:0d1117"
+  width="100%"
+  alt="Footer"
+/>
 
 </div>
